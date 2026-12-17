@@ -1,4 +1,4 @@
-# Classroom Cloud Platform
+# Servers Guide
 
 Deploying and managing student websites on AWS.
 

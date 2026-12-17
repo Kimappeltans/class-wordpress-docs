@@ -1,5 +1,5 @@
 [project]
-site_name = "Classroom Cloud Platform"
+site_name = "Servers Guide"
 site_description = "Deploying and managing student websites on AWS: architecture, server and provider selection, setup, operations and costs for a shared WordPress Multisite platform on Amazon EC2."
 site_author = "Kim Appeltans"
 site_url = "https://kimappeltans.github.io/class-wordpress-docs/"
@@ -8,7 +8,7 @@ extra_css = ["stylesheets/house.css", "stylesheets/brand.css"]
 copyright = "Copyright &copy; 2026 Kim Appeltans"
 nav = [
   { "Home" = "index.md" },
-  { "Servers guide" = [
+  { "Compare options" = [
     { "Why this setup" = "choosing/index.md" },
     { "How it works" = "architecture.md" },
     { "WordPress platforms compared" = "choosing/wordpress-platforms.md" },

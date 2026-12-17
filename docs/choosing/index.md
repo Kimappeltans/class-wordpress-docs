@@ -1,8 +1,8 @@
 ---
-title: Servers guide
+title: Compare options
 ---
 
-# Servers guide
+# Compare options
 
 Kim Appeltans
 {: .byline }

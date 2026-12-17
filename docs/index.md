@@ -2,7 +2,7 @@
 title: Overview
 ---
 
-# Classroom Cloud Platform
+# Servers Guide
 
 Kim Appeltans
 {: .byline }
@@ -15,12 +15,12 @@ This documentation describes a shared class server for student websites: one Ubu
 |---|---|---|
 | **The instructor** setting up a class | [Instructor guide](instructor/index.md) | Four steps, about 30 minutes, every command given |
 | **A student** with a login | [Student guide](students/getting-started.md) | Sign in, pick a theme, publish pages |
-| **Evaluating the design** | [Servers guide](choosing/index.md) | Why one shared server, the architecture, the alternatives |
+| **Evaluating the design** | [Compare options](choosing/index.md) | Why one shared server, the architecture, the alternatives |
 | **Running the class** during term | [Run the class](operations/index.md) | Costs, fixes for common problems, end-of-term shutdown |
 
 <div class="grid cards" markdown>
 
--   :lucide-scale: **1 Servers guide**
+-   :lucide-scale: **1 Compare options**
 
     ---
 
@@ -79,7 +79,7 @@ This documentation describes a shared class server for student websites: one Ubu
 
 ## Why one shared server
 
-A server per student costs about twenty times as much and asks every student to manage Linux. A single WordPress Multisite server gives each student an isolated website and dashboard, while the instructor keeps one machine, one set of updates and one bill. The [Servers guide](choosing/index.md) compares WordPress platforms, cloud providers, server types and EC2 instance types, and explains each choice.
+A server per student costs about twenty times as much and asks every student to manage Linux. A single WordPress Multisite server gives each student an isolated website and dashboard, while the instructor keeps one machine, one set of updates and one bill. The [Compare options](choosing/index.md) compares WordPress platforms, cloud providers, server types and EC2 instance types, and explains each choice.
 
 !!! info "Reference deployment"
     Every screenshot in this documentation comes from a working reference server, instance `i-063d1012272d684cb` in `us-west-2`, with network address `https://100-23-240-250.sslip.io`. Your server will have a different IP address and therefore different site addresses.
