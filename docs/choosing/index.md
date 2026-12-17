@@ -4,6 +4,9 @@ title: Choosing a server
 
 # Choosing a server
 
+Kim Appeltans · Last updated December 16, 2026
+{: .byline }
+
 This platform runs on **one shared Amazon EC2 `t3.micro` server** because it gives every student a working website for about **$12 a month for the whole class**, while still teaching real cloud infrastructure. This section explains the alternatives and why they lost.
 
 ![Monthly cost for a class of 20: one shared server costs 12 to 20 dollars, a server per student costs 140 to 238 dollars](../assets/images/class-cost-comparison.svg)

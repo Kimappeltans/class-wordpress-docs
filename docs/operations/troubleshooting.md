@@ -4,6 +4,9 @@ title: Troubleshooting
 
 # Troubleshooting
 
+Kim Appeltans · Last updated December 16, 2026
+{: .byline }
+
 | Symptom | Likely cause | Fix |
 |---|---|---|
 | No site loads; the browser times out | The server is stopped, or the security group is missing port 443 or 80 | **Instances**: state must be *Running*. **Security** tab: inbound 443 and 80 from `0.0.0.0/0`. |

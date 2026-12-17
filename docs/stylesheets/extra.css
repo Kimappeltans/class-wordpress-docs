@@ -1,0 +1,18 @@
+:root {
+  --md-primary-fg-color: #8c1d2f;
+  --md-primary-fg-color--light: #a8323f;
+  --md-primary-fg-color--dark: #6b1222;
+  --md-accent-fg-color: #a8323f;
+  --md-typeset-a-color: #8c1d2f;
+}
+[data-md-color-scheme="slate"] {
+  --md-typeset-a-color: #e0828e;
+  --md-accent-fg-color: #e0828e;
+}
+.byline {
+  color: var(--md-default-fg-color--light);
+  font-size: 0.8rem;
+  margin-top: -0.6rem;
+  margin-bottom: 1.6rem;
+}
+.md-typeset dl dt { font-weight: 700; margin-top: 1rem; }

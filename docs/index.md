@@ -4,6 +4,9 @@ title: Overview
 
 # Classroom Cloud Platform
 
+Kim Appeltans · Last updated December 16, 2026
+{: .byline }
+
 **Deploying and managing student websites on AWS.**
 
 One Ubuntu server on Amazon EC2 hosts a separate WordPress website for every student in the class. Students sign in through their web browser and build their site with the standard WordPress editor. They never touch a terminal, a server or a database.

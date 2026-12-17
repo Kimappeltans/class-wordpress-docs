@@ -4,6 +4,9 @@ title: Setup script
 
 # Setup script
 
+Kim Appeltans · Last updated December 16, 2026
+{: .byline }
+
 `class-wordpress-setup.sh` turns a fresh Ubuntu 26.04 EC2 server with an Elastic IP into the class platform. See [Install WordPress](../instructor/install-wordpress.md) for how to run it.
 
 [Download class-wordpress-setup.sh](../assets/class-wordpress-setup.sh){ .md-button }

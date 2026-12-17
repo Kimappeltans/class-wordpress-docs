@@ -4,6 +4,9 @@ title: Getting started
 
 # Getting started with your class website
 
+Kim Appeltans · Last updated December 16, 2026
+{: .byline }
+
 You have your own WordPress website on the class server. You only need a web browser: there is nothing to install and no database to set up.
 
 ## What you need

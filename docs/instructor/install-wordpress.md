@@ -4,6 +4,9 @@ title: 3. Install WordPress
 
 # Install WordPress Multisite
 
+Kim Appeltans · Last updated December 16, 2026
+{: .byline }
+
 One script installs the web stack, WordPress Multisite, a site and login for each student, and the HTTPS certificate. It runs for about 5 to 8 minutes.
 
 ## 3.1 Open a terminal on the server
@@ -31,6 +34,15 @@ Pass the number of students; the default is 20.
 ```bash
 sudo bash class-wordpress-setup.sh 20
 ```
+
+What each part of that command does:
+
+| Part | Meaning |
+|---|---|
+| `sudo` | Run as the administrator (root), needed to install software |
+| `bash` | Run the file with the Bash shell |
+| `class-wordpress-setup.sh` | The script you just saved |
+| `20` | The number of student sites to create; change it for your class |
 
 The script prints each step as it runs. It ends with:
 

@@ -4,6 +4,9 @@ title: Instructor guide
 
 # Instructor guide
 
+Kim Appeltans · Last updated December 16, 2026
+{: .byline }
+
 Setting up the class platform takes about 30 minutes and four tasks, done once at the start of the term.
 
 | Step | Task | Time |
@@ -13,12 +16,16 @@ Setting up the class platform takes about 30 minutes and four tasks, done once a
 | 3 | [Install WordPress Multisite](install-wordpress.md) with one site per student | 10 min |
 | 4 | [Hand out logins and manage students](manage-students.md) | 5 min |
 
-## Before you start
+## Getting started
 
-- [x] An AWS account where you can create EC2 instances
-- [x] Signed in to the [AWS console](https://console.aws.amazon.com/)
-- [x] The number of students and how you want to name their sites (the default is `student01` to `student20`)
-- [ ] An AWS Budgets alert, so a forgotten server cannot run up a bill (recommended)
+You will need several things before you begin:
+
+1. **An AWS account** where you can create EC2 instances, and a sign-in to the [AWS console](https://console.aws.amazon.com/).
+2. **A class list**, or at least the number of students. Sites are named `student01`, `student02` and so on.
+3. **About 30 minutes** without interruption; the setup script runs for 5 to 8 of them.
+4. **An AWS Budgets alert** (recommended), so a forgotten server cannot run up a bill. See [Costs](../operations/costs.md#keep-costs-under-control).
+
+No prior Linux experience is needed: every command is given in full and explained.
 
 !!! tip "Pick one region"
     This guide uses **US West (Oregon), `us-west-2`**. Check the region name at the top right of the console before every step. EC2 resources only appear in the region where you created them.

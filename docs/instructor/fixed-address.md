@@ -4,6 +4,9 @@ title: 2. Give it a fixed address
 
 # Give it a fixed address
 
+Kim Appeltans · Last updated December 16, 2026
+{: .byline }
+
 Attach an **Elastic IP**, a public IPv4 address that stays with your account, so the server keeps the same address when it is stopped and started. Every student site address contains this IP, so do this **before** installing WordPress.
 
 ## 2.1 Allocate an Elastic IP

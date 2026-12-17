@@ -4,6 +4,9 @@ title: 4. Manage students
 
 # Manage students
 
+Kim Appeltans · Last updated December 16, 2026
+{: .byline }
+
 All student administration happens in two places: the **WordPress Network Admin** in the browser for everyday tasks, and **WP-CLI** in the terminal for bulk tasks.
 
 ## Hand out logins

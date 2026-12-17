@@ -4,6 +4,9 @@ title: Architecture
 
 # Architecture
 
+Kim Appeltans · Last updated December 16, 2026
+{: .byline }
+
 Every student site runs on the same server, behind the same address, in the same database. WordPress Multisite reads the name in the browser's address bar and serves the matching student's site.
 
 ![Architecture: a visitor reaches a student site through sslip.io DNS, the Elastic IP, the security group and Apache on one EC2 server](assets/images/architecture.svg)

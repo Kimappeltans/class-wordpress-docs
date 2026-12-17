@@ -4,6 +4,7 @@ site_description = "Deploying and managing student websites on AWS: architecture
 site_author = "Kim Appeltans"
 site_url = "https://kimappeltans.github.io/class-wordpress-docs/"
 use_directory_urls = false
+extra_css = ["stylesheets/extra.css"]
 copyright = "Copyright &copy; 2026 Kim Appeltans"
 nav = [
   { "Overview" = "index.md" },
@@ -31,6 +32,7 @@ nav = [
   ] },
   { "Reference" = [
     "reference/install-script.md",
+    "reference/glossary.md",
   ] },
 ]
 
@@ -55,16 +57,16 @@ features = [
 [[project.theme.palette]]
 media = "(prefers-color-scheme: light)"
 scheme = "default"
-primary = "indigo"
-accent = "indigo"
+primary = "custom"
+accent = "custom"
 toggle.icon = "lucide/sun"
 toggle.name = "Switch to dark mode"
 
 [[project.theme.palette]]
 media = "(prefers-color-scheme: dark)"
 scheme = "slate"
-primary = "indigo"
-accent = "indigo"
+primary = "custom"
+accent = "custom"
 toggle.icon = "lucide/moon"
 toggle.name = "Switch to light mode"
 

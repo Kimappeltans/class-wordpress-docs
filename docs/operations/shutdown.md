@@ -4,6 +4,9 @@ title: Stop and shut down
 
 # Stop and shut down
 
+Kim Appeltans · Last updated December 16, 2026
+{: .byline }
+
 ## Between classes: stop the server
 
 A stopped server keeps every site, user and database row and costs only its disk and Elastic IP, about $4.29 a month.
