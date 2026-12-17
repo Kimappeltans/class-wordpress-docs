@@ -12,6 +12,60 @@ A website always runs on a **server**: a computer that is always on, connected t
 !!! abstract "In short"
     The further down this page you go (from shared hosting towards cloud virtual machines), the more you control and the more you must maintain. This platform uses a **cloud virtual machine** because the course is about learning to run one.
 
+## The six types at a glance
+
+<div class="grid cards" markdown>
+
+-   :lucide-users: **[Shared web hosting](#1-shared-web-hosting)**
+
+    ---
+
+    Many sites on one machine, managed for you. Cheapest; no server access.
+
+    *Bluehost, SiteGround, Hostinger*
+
+-   :lucide-sparkles: **[Managed WordPress](#2-managed-wordpress-hosting)**
+
+    ---
+
+    WordPress run, updated and backed up for you. Priced per site.
+
+    *WordPress.com, WP Engine, Kinsta*
+
+-   :lucide-box: **[Virtual private server](#3-virtual-private-server-vps)**
+
+    ---
+
+    Your own virtual machine for one flat monthly price.
+
+    *Lightsail, DigitalOcean, Linode, Hetzner*
+
+-   :lucide-cloud: **[Cloud virtual machine](#4-cloud-virtual-machine-iaas)**
+
+    ---
+
+    A virtual machine built from separate resources, billed per second. **Used here.**
+
+    *Amazon EC2, Azure VMs, Google Compute Engine*
+
+-   :lucide-server: **[Dedicated server](#5-dedicated-bare-metal-server)**
+
+    ---
+
+    A whole physical machine for one customer.
+
+    *OVHcloud, Hetzner, Liquid Web*
+
+-   :lucide-container: **[Containers and serverless](#6-containers-and-serverless)**
+
+    ---
+
+    You ship the application; the platform runs and scales it.
+
+    *AWS Fargate, AWS Lambda, Google Cloud Run*
+
+</div>
+
 ## The layers of a website
 
 Every hosted website sits on the same stack of layers. Each hosting type below differs only in **which layers the provider runs for you**.
@@ -31,6 +85,8 @@ Every hosted website sits on the same stack of layers. Each hosting type below d
 
 **How it works.** All customers share the same operating system, web server and memory. The control panel lets you upload files, create a database and install WordPress with one click.
 
+**Vendors.** Bluehost, SiteGround, HostGator, Hostinger, GoDaddy, Namecheap.
+
 **What you manage.** Only your website files and content.
 
 **Typical cost.** A few dollars a month, often discounted for the first year.
@@ -49,6 +105,8 @@ Every hosted website sits on the same stack of layers. Each hosting type below d
 
 **How it works.** Each site runs in an environment tuned for WordPress, with caching, a content delivery network and automatic backups. You log in to WordPress and the provider's dashboard; there is usually no server access at all.
 
+**Vendors.** WordPress.com, WP Engine, Kinsta, Pressable, Flywheel.
+
 **What you manage.** Your content, theme and allowed plugins.
 
 **Typical cost.** Priced per site, from a few dollars to tens of dollars a month; costs multiply with the number of sites.
@@ -66,6 +124,8 @@ Every hosted website sits on the same stack of layers. Each hosting type below d
 **What it is.** Your own **virtual machine**: a slice of a physical server with its own operating system, memory and disk, isolated from other customers by a hypervisor. You get **root access** (full administrator rights). Examples: Amazon Lightsail, DigitalOcean Droplets, Akamai (Linode), Hetzner.
 
 **How it works.** You pick a plan, a bundle of CPU, memory, disk and monthly traffic for one flat price, and an operating system image. Within a minute you can log in over **SSH** (an encrypted terminal connection) and install whatever you want.
+
+**Vendors.** Amazon Lightsail, DigitalOcean, Akamai (Linode), Vultr, Hetzner, OVHcloud.
 
 **What you manage.** The operating system, security updates, web stack, application and content.
 
@@ -93,6 +153,8 @@ Every hosted website sits on the same stack of layers. Each hosting type below d
 
 Each is billed separately, per second, and can be changed independently: resize the server, grow the disk, or tighten the firewall without rebuilding.
 
+**Vendors.** Amazon EC2, Microsoft Azure Virtual Machines, Google Compute Engine, Oracle Cloud Infrastructure, IBM Cloud Virtual Servers.
+
 **What you manage.** The same layers as a VPS, plus the cloud resources around it.
 
 **Typical cost.** About $8 to $20 a month for 1 to 2 GiB of memory once the IP address and disk are added. Stopping the server stops the compute charge.
@@ -111,6 +173,8 @@ Each is billed separately, per second, and can be changed independently: resize 
 
 **How it works.** The provider racks and powers the hardware; you install and run everything on it. Some clouds also offer bare-metal instances.
 
+**Vendors.** OVHcloud, Hetzner dedicated servers, Liquid Web, IBM Cloud Bare Metal, Amazon EC2 bare-metal instances.
+
 **What you manage.** Everything above the hardware.
 
 **Typical cost.** Tens to hundreds of dollars a month.
@@ -128,6 +192,8 @@ Each is billed separately, per second, and can be changed independently: resize 
 
 **How it works.** The platform starts, stops and scales copies of your application automatically; you never log in to a machine.
 
+**Vendors.** Amazon ECS and AWS Fargate, AWS Lambda, Google Cloud Run, Azure Container Apps, managed Kubernetes (Amazon EKS, Azure AKS, Google GKE).
+
 **What you manage.** The application package and its configuration; the platform manages the servers.
 
 **Typical cost.** Pay per second of running time or per request; can be very low for quiet sites and grows with traffic.
@@ -143,7 +209,7 @@ Each is billed separately, per second, and can be changed independently: resize 
 
 | | Shared hosting | Managed WordPress | VPS | Cloud VM (IaaS) | Dedicated | Containers / serverless |
 |---|---|---|---|---|---|---|
-| Example | cPanel hosting | WordPress.com, WP Engine | Lightsail, DigitalOcean, Linode | **Amazon EC2**, Azure VMs, Google Compute Engine | A rented physical machine | Amazon ECS, AWS Lambda |
+| Vendors | Bluehost, SiteGround, Hostinger, GoDaddy | WordPress.com, WP Engine, Kinsta | Lightsail, DigitalOcean, Linode, Vultr, Hetzner | **Amazon EC2**, Azure VMs, Google Compute Engine, Oracle Cloud | OVHcloud, Hetzner, Liquid Web | AWS Fargate, AWS Lambda, Google Cloud Run |
 | Root access | No | No | Yes | Yes | Yes | Inside the container |
 | Operating system managed by | Provider | Provider | **You** | **You** | **You** | Provider |
 | Web stack managed by | Provider | Provider | **You** | **You** | **You** | **You** (in the container) |

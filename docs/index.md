@@ -7,11 +7,72 @@ title: Overview
 Kim Appeltans
 {: .byline }
 
-**Deploying and managing student websites on AWS.**
+<div class="hero" markdown>
 
-One Ubuntu server on Amazon EC2 hosts a separate WordPress website for every student in the class. Students sign in through their web browser and build their site with the standard WordPress editor. They never touch a terminal, a server or a database.
+<p class="hero-kicker">Deploying and managing student websites on AWS</p>
 
-![A student's WordPress site served from the class server](assets/images/student-site.jpg){ loading=lazy }
+<p class="hero-title">One server. Twenty student websites. About $12 a month.</p>
+
+<p class="hero-text">An Ubuntu server on Amazon EC2 runs a separate WordPress site for every student. Students build in the browser; the instructor manages one machine.</p>
+
+[Start the instructor guide](instructor/index.md){ .md-button .md-button--primary }
+[See why this setup](choosing/index.md){ .md-button }
+
+</div>
+
+<div class="grid cards" markdown>
+
+-   :lucide-scale: **Choosing a server**
+
+    ---
+
+    Server types, EC2 instance families and seven cloud providers compared on price and fit.
+
+    [:lucide-arrow-right: Compare the options](choosing/index.md)
+
+-   :lucide-network: **Architecture**
+
+    ---
+
+    How a request reaches a student site, and every AWS resource explained.
+
+    [:lucide-arrow-right: See the design](architecture.md)
+
+-   :lucide-terminal: **Instructor guide**
+
+    ---
+
+    Launch the server, fix its address, install WordPress and add students in about 30 minutes.
+
+    [:lucide-arrow-right: Set it up](instructor/index.md)
+
+-   :lucide-graduation-cap: **Student guide**
+
+    ---
+
+    Sign in, choose a theme, and publish pages from the browser.
+
+    [:lucide-arrow-right: Get started](students/getting-started.md)
+
+-   :lucide-wallet: **Costs and operations**
+
+    ---
+
+    Monthly costs, resizing, troubleshooting and shutting down at the end of term.
+
+    [:lucide-arrow-right: Run it](operations/costs.md)
+
+-   :lucide-book-open: **Reference**
+
+    ---
+
+    The full setup script and a plain-language glossary of every term.
+
+    [:lucide-arrow-right: Look it up](reference/glossary.md)
+
+</div>
+
+![A student's WordPress site served from the class server](assets/images/student-site.jpg){ loading=lazy .shot }
 
 ## At a glance
 
@@ -25,28 +86,6 @@ One Ubuntu server on Amazon EC2 hosts a separate WordPress website for every stu
 | Student addresses | `https://studentNN.100-23-240-250.sslip.io` (free, no domain to buy) |
 | HTTPS | Free Let's Encrypt certificate, renewed automatically |
 | Running cost | About $12 a month for the whole class, server always on |
-
-## Who this is for
-
-<div class="grid cards" markdown>
-
--   **Instructors**
-
-    ---
-
-    Launch the server, install WordPress, create student accounts and manage the class.
-
-    [→ Instructor guide](instructor/index.md)
-
--   **Students**
-
-    ---
-
-    Sign in, change your site's look, and add pages and posts.
-
-    [→ Student guide](students/getting-started.md)
-
-</div>
 
 ## Why one shared server
 
