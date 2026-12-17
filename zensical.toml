@@ -8,6 +8,12 @@ extra_css = ["stylesheets/extra.css"]
 copyright = "Copyright &copy; 2026 Kim Appeltans"
 nav = [
   { "Overview" = "index.md" },
+  { "Choosing a server" = [
+    "choosing/index.md",
+    "choosing/server-types.md",
+    "choosing/ec2-instance-types.md",
+    "choosing/cloud-providers.md",
+  ] },
   { "Architecture" = "architecture.md" },
   { "Instructor guide" = [
     "instructor/index.md",
@@ -15,12 +21,6 @@ nav = [
     "instructor/fixed-address.md",
     "instructor/install-wordpress.md",
     "instructor/manage-students.md",
-  ] },
-  { "Choosing a server" = [
-    "choosing/index.md",
-    "choosing/server-types.md",
-    "choosing/ec2-instance-types.md",
-    "choosing/cloud-providers.md",
   ] },
   { "Student guide" = [
     "students/getting-started.md",
