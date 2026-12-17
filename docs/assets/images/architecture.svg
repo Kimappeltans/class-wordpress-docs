@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" role="img" aria-label="A visitor reaches a student site through DNS, the AWS security group and Apache on one EC2 server" font-family="Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5b6475"/></marker>
+  </defs>
+  <rect width="900" height="470" rx="12" fill="#ffffff"/>
+  <text x="24" y="36" font-size="17" font-weight="600" fill="#1d2433">One EC2 server answers for every student site</text>
+
+  <!-- Visitors -->
+  <g>
+    <rect x="24" y="76" width="170" height="64" rx="8" fill="none" stroke="#5b6475" stroke-width="1.25"/>
+    <text x="109" y="103" text-anchor="middle" font-size="14" font-weight="600" fill="#1d2433">Visitor's browser</text>
+    <text x="109" y="122" text-anchor="middle" font-size="12" fill="#5b6475">reads a student site</text>
+    <rect x="24" y="160" width="170" height="64" rx="8" fill="none" stroke="#5b6475" stroke-width="1.25"/>
+    <text x="109" y="187" text-anchor="middle" font-size="14" font-weight="600" fill="#1d2433">Student / instructor</text>
+    <text x="109" y="206" text-anchor="middle" font-size="12" fill="#5b6475">signs in at /wp-admin</text>
+  </g>
+
+  <!-- DNS -->
+  <rect x="24" y="268" width="170" height="104" rx="8" fill="none" stroke="#5b6475" stroke-width="1.25"/>
+  <text x="109" y="294" text-anchor="middle" font-size="14" font-weight="600" fill="#1d2433">sslip.io DNS</text>
+  <text x="109" y="314" text-anchor="middle" font-size="12" fill="#5b6475">student01.100-23-240-250</text>
+  <text x="109" y="330" text-anchor="middle" font-size="12" fill="#5b6475">.sslip.io</text>
+  <text x="109" y="350" text-anchor="middle" font-size="12" fill="#5b6475">→ 100.23.240.250</text>
+  <path d="M109 224V268" stroke="#5b6475" stroke-width="1.25" stroke-dasharray="4 4" fill="none"/>
+  <text x="116" y="250" font-size="11.5" fill="#5b6475">name lookup</text>
+
+  <!-- AWS boundary -->
+  <rect x="250" y="60" width="626" height="386" rx="12" fill="#f1f4fb" stroke="#8a93a6" stroke-width="1" stroke-dasharray="6 4"/>
+  <text x="268" y="84" font-size="12.5" font-weight="600" fill="#5b6475">AWS · US West (Oregon) us-west-2 · default VPC</text>
+
+  <!-- Elastic IP + SG -->
+  <rect x="270" y="104" width="150" height="56" rx="8" fill="#ffffff" stroke="#5b6475" stroke-width="1.25"/>
+  <text x="345" y="127" text-anchor="middle" font-size="13.5" font-weight="600" fill="#1d2433">Elastic IP</text>
+  <text x="345" y="146" text-anchor="middle" font-size="12" fill="#5b6475">100.23.240.250</text>
+  <rect x="270" y="180" width="150" height="76" rx="8" fill="#ffffff" stroke="#5b6475" stroke-width="1.25"/>
+  <text x="345" y="203" text-anchor="middle" font-size="13.5" font-weight="600" fill="#1d2433">Security group</text>
+  <text x="345" y="222" text-anchor="middle" font-size="12" fill="#5b6475">in: 443, 80, 22</text>
+  <text x="345" y="239" text-anchor="middle" font-size="12" fill="#5b6475">everything else blocked</text>
+
+  <!-- EC2 -->
+  <rect x="450" y="100" width="406" height="326" rx="10" fill="#ffffff" stroke="#3f51b5" stroke-width="2"/>
+  <text x="468" y="125" font-size="14" font-weight="600" fill="#1d2433">EC2 t3.micro · Ubuntu 26.04 LTS · 8 GiB gp3 disk</text>
+
+  <rect x="470" y="142" width="366" height="58" rx="8" fill="#e8ebf8" stroke="#3f51b5" stroke-width="1.25"/>
+  <text x="653" y="166" text-anchor="middle" font-size="13.5" font-weight="600" fill="#1d2433">Apache 2 web server</text>
+  <text x="653" y="185" text-anchor="middle" font-size="12" fill="#5b6475">HTTPS · free Let's Encrypt certificate</text>
+
+  <rect x="470" y="218" width="366" height="58" rx="8" fill="#e8ebf8" stroke="#3f51b5" stroke-width="1.25"/>
+  <text x="653" y="242" text-anchor="middle" font-size="13.5" font-weight="600" fill="#1d2433">WordPress Multisite (PHP 8.5)</text>
+  <text x="653" y="261" text-anchor="middle" font-size="12" fill="#5b6475">network admin + one site per student</text>
+
+  <rect x="470" y="294" width="366" height="58" rx="8" fill="#e8ebf8" stroke="#3f51b5" stroke-width="1.25"/>
+  <text x="653" y="318" text-anchor="middle" font-size="13.5" font-weight="600" fill="#1d2433">MariaDB database "wordpress"</text>
+  <text x="653" y="337" text-anchor="middle" font-size="12" fill="#5b6475">one set of tables per site: wp_2_posts, wp_3_posts …</text>
+
+  <text x="470" y="384" font-size="12" fill="#5b6475">Instructor manages it with EC2 Instance Connect</text>
+  <text x="470" y="402" font-size="12" fill="#5b6475">and the WordPress Network Admin dashboard</text>
+
+  <!-- connectors -->
+  <g stroke="#5b6475" stroke-width="1.25" fill="none">
+    <path d="M194 108H232V132H270" marker-end="url(#a)"/>
+    <path d="M194 192H232V140H270" marker-end="url(#a)"/>
+    <path d="M345 160V180" marker-end="url(#a)"/>
+    <path d="M420 200H470" marker-end="url(#a)"/>
+    <path d="M653 200V218" marker-end="url(#a)"/>
+    <path d="M653 276V294" marker-end="url(#a)"/>
+  </g>
+  <text x="200" y="100" font-size="11.5" fill="#5b6475">HTTPS 443</text>
+</svg>
