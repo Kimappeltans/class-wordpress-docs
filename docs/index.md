@@ -2,7 +2,9 @@
 title: Overview
 ---
 
-# Class WordPress Platform
+# Classroom Cloud Platform
+
+**Deploying and managing student websites on AWS.**
 
 One Ubuntu server on Amazon EC2 hosts a separate WordPress website for every student in the class. Students sign in through their web browser and build their site with the standard WordPress editor. They never touch a terminal, a server or a database.
 
@@ -45,7 +47,7 @@ One Ubuntu server on Amazon EC2 hosts a separate WordPress website for every stu
 
 ## Why one shared server
 
-A server per student costs about twenty times as much and asks every student to manage Linux. A single WordPress Multisite server gives each student an isolated website and dashboard, while the instructor keeps one machine, one set of updates and one bill. See [Costs](operations/costs.md) for the numbers.
+A server per student costs about twenty times as much and asks every student to manage Linux. A single WordPress Multisite server gives each student an isolated website and dashboard, while the instructor keeps one machine, one set of updates and one bill. [Choosing a server](choosing/index.md) compares server types, EC2 instance types and cloud providers, and explains each choice.
 
 !!! info "Reference deployment"
     Every screenshot in this documentation comes from a working reference server, instance `i-063d1012272d684cb` in `us-west-2`, with network address `https://100-23-240-250.sslip.io`. Your server will have a different IP address and therefore different site addresses.

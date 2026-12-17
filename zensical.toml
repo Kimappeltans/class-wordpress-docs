@@ -1,6 +1,6 @@
 [project]
-site_name = "Class WordPress Platform"
-site_description = "Instructor and student documentation for a shared WordPress Multisite server on Amazon EC2 (Ubuntu, Apache, MariaDB)."
+site_name = "Classroom Cloud Platform"
+site_description = "Deploying and managing student websites on AWS: architecture, server and provider selection, setup, operations and costs for a shared WordPress Multisite platform on Amazon EC2."
 site_author = "Kim Appeltans"
 site_url = "https://kimappeltans.github.io/class-wordpress-docs/"
 use_directory_urls = false
@@ -14,6 +14,12 @@ nav = [
     "instructor/fixed-address.md",
     "instructor/install-wordpress.md",
     "instructor/manage-students.md",
+  ] },
+  { "Choosing a server" = [
+    "choosing/index.md",
+    "choosing/server-types.md",
+    "choosing/ec2-instance-types.md",
+    "choosing/cloud-providers.md",
   ] },
   { "Student guide" = [
     "students/getting-started.md",

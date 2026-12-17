@@ -1,6 +1,8 @@
-# Class WordPress Platform documentation
+# Classroom Cloud Platform
 
-Instructor and student documentation for a shared WordPress Multisite server on Amazon EC2 (Ubuntu 26.04, Apache, PHP, MariaDB), one site per student, with free HTTPS.
+Deploying and managing student websites on AWS.
+
+Documentation for a shared WordPress Multisite server on Amazon EC2 (Ubuntu 26.04, Apache, PHP, MariaDB), one site per student, with free HTTPS: architecture, server and cloud-provider selection, setup, student guide, operations and costs.
 
 **Live site:** https://kimappeltans.github.io/class-wordpress-docs/
 
