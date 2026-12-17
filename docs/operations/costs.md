@@ -7,7 +7,7 @@ title: Costs
 Kim Appeltans
 {: .byline }
 
-The whole class runs on one server for about **$12 a month** when it is always on, or **under $5 a month** when it is stopped outside class hours.
+A shared class server on `t3.micro` costs about **$12 a month** always on, or **under $5 a month** when it is stopped outside class hours. For larger classes and other approaches, see [Class sizes compared](../choosing/class-sizes.md).
 
 Prices are AWS on-demand list prices for `us-west-2` as of December 2026. Check the [EC2 pricing page](https://aws.amazon.com/ec2/pricing/on-demand/) before you budget.
 
@@ -17,10 +17,12 @@ Prices are AWS on-demand list prices for `us-west-2` as of December 2026. Check 
 |---|---|
 | `t3.micro` (2 vCPU, 1 GiB) | $0.0104 per hour |
 | `t3.small` (2 vCPU, 2 GiB) | $0.0208 per hour |
+| `t3.medium` (2 vCPU, 4 GiB) | $0.0416 per hour |
+| `t3.large` (2 vCPU, 8 GiB) | $0.0832 per hour |
 | Elastic IP (public IPv4) | $0.005 per hour, running or stopped ([AWS](https://aws.amazon.com/blogs/aws/new-aws-public-ipv4-address-charge-public-ip-insights/)) |
 | EBS gp3 storage | about $0.08 per GB per month ([AWS](https://aws.amazon.com/ebs/pricing/)) |
 
-## Monthly cost for the whole class
+## Monthly cost of one shared server
 
 | Scenario | Compute | Elastic IP | 8 GB disk | Total per month |
 |---|---|---|---|---|
@@ -29,7 +31,7 @@ Prices are AWS on-demand list prices for `us-west-2` as of December 2026. Check 
 | `t3.micro`, on 40 h (class hours only) | $0.42 | $3.65 | $0.64 | **$4.71** |
 | Stopped all month | $0 | $3.65 | $0.64 | **$4.29** |
 
-For comparison, one `t3.micro` per student for 20 students, always on, costs about $238 a month.
+For comparison, a separate `t3.micro` for each student costs about $11.88 per student per month always on, or $1.26 at 40 hours a month.
 
 The AWS Free Tier, where your account still has it, covers 750 hours a month of `t3.micro` and of public IPv4, which is this whole server.
 

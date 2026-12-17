@@ -7,9 +7,9 @@ title: Comparing cloud providers
 Kim Appeltans
 {: .byline }
 
-For a 2 GB server big enough for a class of 20, every major provider costs between about **$12 and $20 a month**, and Oracle offers one free. Price alone does not decide it: this platform uses **AWS EC2** because the course teaches the cloud skills employers ask for, and the extra few dollars a month buy that.
+For a 2 GB server, enough for a standard class of about 15 to 40 students editing at once, every major provider costs between about **$12 and $20 a month**, and Oracle offers one free. Price alone does not decide it: this platform uses **AWS EC2** because the course teaches the cloud skills employers ask for, and the extra few dollars a month buy that.
 
-## Price for the server this class needs
+## Price for a 2 GB class server
 
 One shared Linux server with **2 GB of memory**, running all month. Prices are list prices in US regions, checked in December 2026.
 
@@ -56,7 +56,7 @@ Pick the row that matches your main goal.
 
 ## Scoring the options for this course
 
-Our weighting for a course that teaches web deployment to 20 students. Scores are 1 (poor) to 5 (best).
+A weighting for a course that teaches web deployment. Scores are 1 (poor) to 5 (best).
 
 | Criterion | Weight | AWS EC2 | Lightsail | Azure | Google Cloud | DigitalOcean / Linode | Hetzner | Oracle Free |
 |---|---|---|---|---|---|---|---|---|
@@ -74,7 +74,7 @@ Our weighting for a course that teaches web deployment to 20 students. Scores ar
 1. **Skills.** Launching EC2 teaches regions, AMIs, instance types, security groups, Elastic IPs and SSH, concepts that carry straight into cloud jobs and certifications.
 2. **Cost control.** Per-second billing and stop/start: running only during class costs under $5 a month, which flat-rate VPS plans cannot match.
 3. **One account for what comes next.** Backups (EBS snapshots), a managed database (RDS), a CDN (CloudFront) and load balancing are all in the same console.
-4. **The cost difference is small.** About $7 a month more than the cheapest bundle, for a class of 20.
+4. **The cost difference is small.** About $7 a month more than the cheapest bundle at this size.
 
 **When we would pick something else:** a course that only needs WordPress, not servers, would use Lightsail or DigitalOcean for their simplicity; a course with no budget at all would use Oracle Always Free and accept the harder console.
 

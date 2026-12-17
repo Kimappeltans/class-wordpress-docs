@@ -9,7 +9,7 @@ Kim Appeltans
 
 **Audience:** instructors and academic technology staff choosing where student websites should live.
 
-Before building a server, check whether a platform the university already runs, or an education vendor, meets the course's needs. This page compares five options for a class of 20 students, each with their own WordPress site.
+Before building a server, check whether a platform the university already runs, or an education vendor, meets the course's needs. This page compares five options for giving each student their own WordPress site. For costs at different class sizes, see [Class sizes compared](class-sizes.md).
 
 ## The options
 
@@ -25,11 +25,11 @@ Before building a server, check whether a platform the university already runs, 
 
 ## Side by side
 
-Figures are for a class of 20 for one term. Prices checked December 2026; confirm with each vendor.
+Prices checked December 2026; confirm with each vendor.
 
 | | University WordPress service | Reclaim Hosting (Domain of One's Own) | WordPress.com | Lightsail WordPress | EC2 Multisite (this platform) |
 |---|---|---|---|---|---|
-| **Monthly cost for 20 students** | Usually none to the course; confirm with central IT | Institutional contract, from about $1.40 per account a month at 500 accounts | About $80 (20 × Personal, billed yearly) | $12 to $24 for one shared server | About $12 |
+| **How cost scales** | Usually no charge to the course | Institutional contract, from about $700 a month for up to 500 accounts | About $4 per student per month (Personal, billed yearly) | Per server: from $12 a month | One shared server: about $12 to $69 a month from 15 to 300 students |
 | **Who runs and patches it** | Central IT | Reclaim Hosting | Automattic | Instructor | Instructor |
 | **University sign-in (single sign-on)** | Yes | Available, set up per institution | No | No | No |
 | **Data classification** | Public; confirm with Information Security for anything else | Needs information security approval for anything beyond Public | Public content only | Public content only | Public content only |
@@ -55,7 +55,7 @@ This course teaches web deployment, so skills carry the most weight. Scores are 
 | Criterion | Weight | University WordPress | Reclaim | WordPress.com | Lightsail | EC2 Multisite |
 |---|---|---|---|---|---|---|
 | What students learn about hosting | 30% | 1 | 4 | 1 | 3 | 5 |
-| Cost for one class | 20% | 4 | 2 | 2 | 4 | 5 |
+| Cost | 20% | 4 | 2 | 2 | 4 | 5 |
 | Security, sign-in and data | 20% | 5 | 4 | 3 | 2 | 2 |
 | Support load on the instructor | 15% | 5 | 4 | 4 | 2 | 2 |
 | Time to start | 15% | 2 | 2 | 5 | 4 | 4 |

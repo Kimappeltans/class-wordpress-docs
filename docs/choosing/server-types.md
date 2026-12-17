@@ -115,7 +115,7 @@ Every hosted website sits on the same stack of layers. Each hosting type below d
 |---|---|
 | WordPress stays fast, updated and backed up | Students learn WordPress, not hosting |
 | Expert WordPress support | Plugin restrictions on cheaper plans |
-| No server to secure | Per-site pricing is expensive for 20 students |
+| No server to secure | Per-site pricing multiplies with every student |
 
 **Choose it when** the site matters more than the infrastructure, such as a business or department website.
 
@@ -216,7 +216,7 @@ Each is billed separately, per second, and can be changed independently: resize 
 | Pricing model | Flat monthly | Per site, monthly | Flat monthly bundle | Per second, per resource | Flat monthly, high | Per request or per second |
 | Scales by | Upgrading the plan | Upgrading the plan | Upgrading the bundle | Resizing or adding instances in minutes | Buying hardware | Automatically |
 | Skills transfer to cloud jobs | Low | Low | Medium | **High** | Medium | High |
-| Fit for this class | Poor | Poor (cost × 20) | Good | **Best** | Poor | Poor |
+| Fit for a class server | Poor | Poor (cost per student) | Good | **Best** | Poor | Poor |
 
 ## Why this platform uses a cloud virtual machine
 

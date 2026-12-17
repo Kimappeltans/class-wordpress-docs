@@ -8,32 +8,42 @@ extra_css = ["stylesheets/house.css", "stylesheets/brand.css"]
 copyright = "Copyright &copy; 2026 Kim Appeltans"
 nav = [
   { "Home" = "index.md" },
+  { "Tutorial" = [
+    { "Overview" = "tutorial/index.md" },
+    { "1. Launch the server" = "tutorial/launch.md" },
+    { "2. Connect and explore" = "tutorial/connect.md" },
+    { "3. Stop and clean up" = "tutorial/clean-up.md" },
+  ] },
+  { "Instructor guide" = [
+    { "Set up a class server" = [
+      { "Overview: four steps" = "instructor/index.md" },
+      { "1. Launch the server" = "instructor/launch-server.md" },
+      { "2. Give it a fixed address" = "instructor/fixed-address.md" },
+      { "3. Install WordPress" = "instructor/install-wordpress.md" },
+      { "4. Add and manage students" = "instructor/manage-students.md" },
+    ] },
+    { "Run the class" = [
+      { "Tasks by time of term" = "operations/index.md" },
+      { "Costs and resizing" = "operations/costs.md" },
+      { "Troubleshooting" = "operations/troubleshooting.md" },
+      { "Stop and shut down" = "operations/shutdown.md" },
+    ] },
+  ] },
+  { "Student guide" = [
+    { "Getting started" = "students/getting-started.md" },
+  ] },
   { "Compare options" = [
-    { "Why this setup" = "choosing/index.md" },
+    { "Overview" = "choosing/index.md" },
+    { "Class sizes compared" = "choosing/class-sizes.md" },
     { "How it works" = "architecture.md" },
     { "WordPress platforms compared" = "choosing/wordpress-platforms.md" },
     { "Types of servers" = "choosing/server-types.md" },
     { "Cloud providers compared" = "choosing/cloud-providers.md" },
     { "EC2 instance types" = "choosing/ec2-instance-types.md" },
   ] },
-  { "Instructor guide" = [
-    { "Overview: four steps" = "instructor/index.md" },
-    { "1. Launch the server" = "instructor/launch-server.md" },
-    { "2. Give it a fixed address" = "instructor/fixed-address.md" },
-    { "3. Install WordPress" = "instructor/install-wordpress.md" },
-    { "4. Add and manage students" = "instructor/manage-students.md" },
-  ] },
-  { "Student guide" = [
-    { "Getting started" = "students/getting-started.md" },
-  ] },
-  { "Run the class" = [
-    { "Overview" = "operations/index.md" },
-    { "Costs and budget" = "operations/costs.md" },
-    { "Troubleshooting" = "operations/troubleshooting.md" },
-    { "Stop and shut down" = "operations/shutdown.md" },
-  ] },
   { "Reference" = [
-    { "Setup script" = "reference/install-script.md" },
+    { "Message board script (tutorial)" = "reference/message-board-script.md" },
+    { "Class server script" = "reference/install-script.md" },
     { "Glossary" = "reference/glossary.md" },
   ] },
 ]

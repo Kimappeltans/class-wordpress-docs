@@ -25,7 +25,7 @@ Every student site runs on the same server, behind the same address, in the same
 |---|---|---|---|
 | Region | The AWS location that holds the server | US West (Oregon), `us-west-2` | Pick one region and keep everything in it; resources in other regions are not shown. |
 | AMI | The disk image the server boots from | Ubuntu Server 26.04 LTS, 64-bit x86, Canonical (verified provider) | Long-term support release with five years of security updates. The login user is `ubuntu`. |
-| Instance type | The size of the virtual machine | `t3.micro`: 2 vCPU, 1 GiB memory | Enough for a demonstration and light class use. Move to `t3.small` (2 GiB) when 20 students edit at the same time; see [Costs](operations/costs.md). |
+| Instance type | The size of the virtual machine | `t3.micro`: 2 vCPU, 1 GiB memory | Enough for a demonstration and light class use. Move up a size as more students edit at once; see [Class sizes compared](choosing/class-sizes.md#sizing-a-shared-server). |
 | Key pair | SSH key for terminal login | None | The instructor logs in through EC2 Instance Connect in the browser, which issues a short-lived key per session. |
 | Elastic IP | A fixed public IPv4 address | `100.23.240.250` | Every site address contains this IP, so it must never change, even if the server is stopped and started. |
 | Security group | The server's firewall | `student-web-sg`: inbound 443 (HTTPS), 80 (HTTP) and 22 (SSH) from anywhere | 443 and 80 serve the websites; 80 also answers Let's Encrypt's certificate check. 22 is for Instance Connect. |

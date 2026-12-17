@@ -7,21 +7,30 @@ title: Compare options
 Kim Appeltans
 {: .byline }
 
-This platform runs on **one shared Amazon EC2 `t3.micro` server** because it gives every student a working website for about **$12 a month for the whole class**, while still teaching real cloud infrastructure. This section explains the alternatives and why they lost.
+This section explains the choices behind a class web server: which approach suits which class size, which hosting platform, which cloud provider and which server size. Each page compares the options side by side and says when each one wins.
 
-![Monthly cost for a class of 20: one shared server costs 12 to 20 dollars, a server per student costs 140 to 238 dollars](../assets/images/class-cost-comparison.svg)
+## Start with two questions
 
-## The decision in one table
+1. **What should students learn?** Publishing a website, or how hosting and servers work?
+2. **How many students, and how many at the same time?** Enrolment decides the budget; simultaneous editing decides the server size.
 
-| Question | Our answer | Consequence |
+| If the course... | Consider | Read |
 |---|---|---|
-| Use a university or vendor WordPress platform instead? | **No, for this course**: it teaches hosting, so students need to see the server | The university's WordPress service or Domain of One's Own fit courses that only publish. See [Comparing WordPress platforms](wordpress-platforms.md). |
-| Hosting model? | A **cloud virtual machine** (IaaS) | We control the operating system and stack; we also patch it. See [Types of servers](server-types.md). |
-| One server or one per student? | **One shared server** | About a twentieth of the cost; students get a site, not a server. See [Comparing cloud providers](cloud-providers.md). |
-| Which AWS service? | **EC2**, not Lightsail | Same price at this size, but EC2 teaches the concepts industry uses: instance types, security groups, Elastic IPs. |
-| Which instance family? | **T (burstable)** | A class site is idle most of the time and busy in short bursts, which is exactly what burstable instances are priced for. See [EC2 instance types](ec2-instance-types.md). |
-| Which size? | **`t3.micro`** (1 GiB), moving to **`t3.small`** (2 GiB) for full-class sessions | Enough memory for WordPress with swap; one click to resize. |
-| Which processor? | **Intel x86 (`t3`)** | Matches the default Ubuntu image and every tutorial. Graviton (`t4g`) is cheaper per GiB and a sound next step. |
+| Teaches servers, Linux or the cloud, and is small | A server per student | [Class sizes compared](class-sizes.md) |
+| Teaches web publishing with real hosting, any size up to about 100 | One shared WordPress Multisite server | [Class sizes compared](class-sizes.md) |
+| Only needs students to publish, or needs university sign-in | The university's WordPress service | [WordPress platforms compared](wordpress-platforms.md) |
+| Wants every student to keep a site after the course | An education hosting vendor | [WordPress platforms compared](wordpress-platforms.md) |
+
+## The pages in this section
+
+| Page | Answers |
+|---|---|
+| [Class sizes compared](class-sizes.md) | What each approach costs for 15, 40, 100 and 300 students, and how big a shared server must be |
+| [How it works](../architecture.md) | How a request reaches a student site, and what each AWS resource does |
+| [WordPress platforms compared](wordpress-platforms.md) | The university service, education vendors, WordPress.com, Lightsail and EC2 |
+| [Types of servers](server-types.md) | Shared hosting, managed WordPress, VPS, cloud virtual machines, dedicated servers and serverless |
+| [Cloud providers compared](cloud-providers.md) | AWS, Azure, Google Cloud, DigitalOcean, Linode, Hetzner and Oracle on price and fit |
+| [EC2 instance types](ec2-instance-types.md) | What `t3.micro` means, and which family and size to pick |
 
 ## How to choose for your own project
 

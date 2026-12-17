@@ -7,28 +7,37 @@ title: Overview
 Kim Appeltans
 {: .byline }
 
-This documentation describes a shared class server for student websites: one Ubuntu server on Amazon EC2 runs WordPress Multisite, with a separate site for each student. It covers planning, setup, day-to-day running and costs.
+A guide to hosting student websites on Amazon EC2, for classes of any size. Learn the basics in a hands-on tutorial, set up a shared WordPress server for a whole class, and compare the options by class size, platform, provider and cost.
 
 ## Start here
 
 | You are | Go to | What you'll find |
 |---|---|---|
+| **New to cloud servers** | [Tutorial](tutorial/index.md) | Launch one server with a database-driven website, step by step, in about 45 minutes |
 | **The instructor** setting up a class | [Instructor guide](instructor/index.md) | Four steps, about 30 minutes, every command given |
 | **A student** with a login | [Student guide](students/getting-started.md) | Sign in, pick a theme, publish pages |
-| **Evaluating the design** | [Compare options](choosing/index.md) | Why one shared server, the architecture, the alternatives |
+| **Planning for a course** | [Compare options](choosing/index.md) | Approaches compared for 15 to 300 students, platforms, providers and costs |
 | **Running the class** during term | [Run the class](operations/index.md) | Costs, fixes for common problems, end-of-term shutdown |
 
 <div class="grid cards" markdown>
 
--   :lucide-scale: **1 Compare options**
+-   :lucide-rocket: **Tutorial**
 
     ---
 
-    Why one shared server, how a request reaches a student site, and WordPress platforms, cloud providers and server types compared.
+    Launch your first EC2 server and run a database-driven website on it, in three lessons.
 
-    [:lucide-arrow-right: Why this setup](choosing/index.md)
+    [:lucide-arrow-right: Start the tutorial](tutorial/index.md)
 
--   :lucide-terminal: **2 Instructor guide**
+-   :lucide-scale: **Compare options**
+
+    ---
+
+    Approaches by class size, how a request reaches a student site, and platforms, cloud providers and server types compared.
+
+    [:lucide-arrow-right: Compare the options](choosing/index.md)
+
+-   :lucide-terminal: **Instructor guide**
 
     ---
 
@@ -36,7 +45,7 @@ This documentation describes a shared class server for student websites: one Ubu
 
     [:lucide-arrow-right: Start the four steps](instructor/index.md)
 
--   :lucide-graduation-cap: **3 Student guide**
+-   :lucide-graduation-cap: **Student guide**
 
     ---
 
@@ -44,7 +53,7 @@ This documentation describes a shared class server for student websites: one Ubu
 
     [:lucide-arrow-right: Get started](students/getting-started.md)
 
--   :lucide-wallet: **4 Run the class**
+-   :lucide-wallet: **Run the class**
 
     ---
 
@@ -75,11 +84,11 @@ This documentation describes a shared class server for student websites: one Ubu
 | Application | WordPress Multisite, one site per student |
 | Student addresses | `https://studentNN.100-23-240-250.sslip.io` (free, no domain to buy) |
 | HTTPS | Free Let's Encrypt certificate, renewed automatically |
-| Running cost | About $12 a month for the whole class, server always on |
+| Running cost | About $12 a month for a small class on `t3.micro`, server always on; see [Class sizes compared](choosing/class-sizes.md) for larger classes |
 
 ## Why one shared server
 
-A server per student costs about twenty times as much and asks every student to manage Linux. A single WordPress Multisite server gives each student an isolated website and dashboard, while the instructor keeps one machine, one set of updates and one bill. The [Compare options](choosing/index.md) compares WordPress platforms, cloud providers, server types and EC2 instance types, and explains each choice.
+A server per student costs more with every student added and asks each one to manage Linux. A single WordPress Multisite server gives each student an isolated website and dashboard, while the instructor keeps one machine, one set of updates and one bill. The [Compare options](choosing/index.md) compares WordPress platforms, cloud providers, server types and EC2 instance types, and explains each choice.
 
 !!! info "Reference deployment"
     Every screenshot in this documentation comes from a working reference server, instance `i-063d1012272d684cb` in `us-west-2`, with network address `https://100-23-240-250.sslip.io`. Your server will have a different IP address and therefore different site addresses.
