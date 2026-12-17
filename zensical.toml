@@ -11,8 +11,8 @@ nav = [
   { "Choosing a server" = [
     "choosing/index.md",
     "choosing/server-types.md",
-    "choosing/ec2-instance-types.md",
     "choosing/cloud-providers.md",
+    "choosing/ec2-instance-types.md",
   ] },
   { "Architecture" = "architecture.md" },
   { "Instructor guide" = [
