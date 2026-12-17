@@ -46,3 +46,8 @@ Switch to `t3.small` before a class where every student edits at once. The Elast
 - [ ] Create a monthly budget with email alerts in **AWS Budgets**.
 - [ ] Stop the server outside class if students do not need their sites online all week.
 - [ ] Release the Elastic IP and terminate the server at the end of the term; see [Shut down](shutdown.md).
+
+---
+
+*Last updated December 17, 2026*
+{: .updated }

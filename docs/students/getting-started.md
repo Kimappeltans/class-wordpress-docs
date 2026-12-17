@@ -68,3 +68,8 @@ Your site is public on the internet at your site address. Anyone you send the li
 | Forgot your password | Ask your instructor to reset it |
 | "Sorry, you are not allowed to access this page" | You are signed in to the wrong site; check the address starts with your own `studentNN` |
 | Your site does not load at all | Tell your instructor; the server may be stopped between classes |
+
+---
+
+*Last updated December 17, 2026*
+{: .updated }

@@ -85,3 +85,8 @@ Then open your base address in a browser. The network's main site appears, serve
     The script expects a new Ubuntu server. Running it a second time stops with an error at the database or WordPress step rather than overwriting the class. To add students later, follow [Manage students](manage-students.md#add-a-student).
 
 [Next: manage students →](manage-students.md){ .md-button .md-button--primary }
+
+---
+
+*Last updated December 17, 2026*
+{: .updated }

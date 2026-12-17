@@ -1,8 +1,8 @@
 ---
-title: Choosing a server
+title: Servers guide
 ---
 
-# Choosing a server
+# Servers guide
 
 Kim Appeltans
 {: .byline }
@@ -15,6 +15,7 @@ This platform runs on **one shared Amazon EC2 `t3.micro` server** because it giv
 
 | Question | Our answer | Consequence |
 |---|---|---|
+| Use a university or vendor WordPress platform instead? | **No, for this course**: it teaches hosting, so students need to see the server | HarvardSites WordPress or Domain of One's Own fit courses that only publish. See [Comparing WordPress platforms](wordpress-platforms.md). |
 | Hosting model? | A **cloud virtual machine** (IaaS) | We control the operating system and stack; we also patch it. See [Types of servers](server-types.md). |
 | One server or one per student? | **One shared server** | About a twentieth of the cost; students get a site, not a server. See [Comparing cloud providers](cloud-providers.md). |
 | Which AWS service? | **EC2**, not Lightsail | Same price at this size, but EC2 teaches the concepts industry uses: instance types, security groups, Elastic IPs. |
@@ -34,3 +35,8 @@ Answer these in order. Each answer narrows the next.
 
 !!! info "Prices"
     All prices in this section are AWS on-demand list prices for Linux in US West (Oregon), `us-west-2`, as of December 2026, and assume 730 hours a month. Prices differ by region and change over time; check the [EC2 pricing page](https://aws.amazon.com/ec2/pricing/on-demand/) and the [Lightsail pricing page](https://aws.amazon.com/lightsail/pricing/) before you budget.
+
+---
+
+*Last updated December 17, 2026*
+{: .updated }

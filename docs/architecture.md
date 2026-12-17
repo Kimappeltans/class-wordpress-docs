@@ -51,3 +51,8 @@ Every student site runs on the same server, behind the same address, in the same
 **sslip.io instead of a purchased domain.** sslip.io resolves any name that contains an IP address to that address, at no cost and with no setup. The trade-off is that the addresses depend on the Elastic IP; if that address is released, every site address changes.
 
 **Students are site administrators, not network administrators.** Each student fully controls their own site's content, theme and pages. Only the instructor can install plugins and themes, add sites or map domains, which keeps the shared server stable.
+
+---
+
+*Last updated December 17, 2026*
+{: .updated }

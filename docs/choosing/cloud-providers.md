@@ -77,3 +77,13 @@ Our weighting for a course that teaches web deployment to 20 students. Scores ar
 4. **The cost difference is small.** About $7 a month more than the cheapest bundle, for a class of 20.
 
 **When we would pick something else:** a course that only needs WordPress, not servers, would use Lightsail or DigitalOcean for their simplicity; a course with no budget at all would use Oracle Always Free and accept the harder console.
+
+## Related pages
+
+- [Comparing WordPress platforms](wordpress-platforms.md): Harvard's own platform, education vendors and managed WordPress, scored on security, sign-in and support
+- [EC2 instance types](ec2-instance-types.md): choosing the server size
+
+---
+
+*Last updated December 17, 2026*
+{: .updated }

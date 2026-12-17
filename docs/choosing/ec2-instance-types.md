@@ -67,3 +67,8 @@ Sources: [EC2 on-demand pricing](https://aws.amazon.com/ec2/pricing/on-demand/);
 | Database grows beyond a few GB or needs backups you do not manage | Keep EC2 for the web server and move the database to Amazon RDS |
 
 To resize, see [Costs → Change the server size](../operations/costs.md#change-the-server-size). The Elastic IP keeps every site address the same.
+
+---
+
+*Last updated December 17, 2026*
+{: .updated }

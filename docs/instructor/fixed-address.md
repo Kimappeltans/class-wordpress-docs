@@ -40,3 +40,8 @@ sslip.io is a free public DNS service: any name that contains an IP address reso
     An Elastic IP costs $0.005 per hour, the same as any public IPv4 address, whether or not the server is running. See [Costs](../operations/costs.md).
 
 [Next: install WordPress →](install-wordpress.md){ .md-button .md-button--primary }
+
+---
+
+*Last updated December 17, 2026*
+{: .updated }

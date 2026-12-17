@@ -29,3 +29,8 @@ No prior Linux experience is needed: every command is given in full and explaine
 
 !!! tip "Pick one region"
     This guide uses **US West (Oregon), `us-west-2`**. Check the region name at the top right of the console before every step. EC2 resources only appear in the region where you created them.
+
+---
+
+*Last updated December 17, 2026*
+{: .updated }

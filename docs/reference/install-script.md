@@ -160,3 +160,8 @@ echo "SETUP COMPLETE"
 echo "Network admin: https://$BASE/wp-admin/network/"
 echo "Logins:        sudo cat $LOGINS"
 ```
+
+---
+
+*Last updated December 17, 2026*
+{: .updated }

@@ -43,3 +43,8 @@ Then download the files, or create an EBS snapshot: **Elastic Block Store → Vo
 
 !!! success "Nothing left running"
     After these four steps the class platform costs nothing. Check **Billing → Bills** the following month to confirm.
+
+---
+
+*Last updated December 17, 2026*
+{: .updated }

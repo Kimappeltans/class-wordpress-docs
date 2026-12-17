@@ -7,46 +7,36 @@ title: Overview
 Kim Appeltans
 {: .byline }
 
-<div class="hero" markdown>
+This documentation describes a shared class server for student websites: one Ubuntu server on Amazon EC2 runs WordPress Multisite, with a separate site for each student. It covers planning, setup, day-to-day running and costs.
 
-<p class="hero-kicker">Deploying and managing student websites on AWS</p>
+## Start here
 
-<p class="hero-title">One server. Twenty student websites. About $12 a month.</p>
-
-<p class="hero-text">An Ubuntu server on Amazon EC2 runs a separate WordPress site for every student. Students build in the browser; the instructor manages one machine.</p>
-
-[Start the instructor guide](instructor/index.md){ .md-button .md-button--primary }
-[See why this setup](choosing/index.md){ .md-button }
-
-</div>
+| You are | Go to | What you'll find |
+|---|---|---|
+| **The instructor** setting up a class | [Instructor guide](instructor/index.md) | Four steps, about 30 minutes, every command given |
+| **A student** with a login | [Student guide](students/getting-started.md) | Sign in, pick a theme, publish pages |
+| **Evaluating the design** | [Servers guide](choosing/index.md) | Why one shared server, the architecture, the alternatives |
+| **Running the class** during term | [Run the class](operations/index.md) | Costs, fixes for common problems, end-of-term shutdown |
 
 <div class="grid cards" markdown>
 
--   :lucide-scale: **Choosing a server**
+-   :lucide-scale: **1 Servers guide**
 
     ---
 
-    Server types, EC2 instance families and seven cloud providers compared on price and fit.
+    Why one shared server, how a request reaches a student site, and WordPress platforms, cloud providers and server types compared.
 
-    [:lucide-arrow-right: Compare the options](choosing/index.md)
+    [:lucide-arrow-right: Why this setup](choosing/index.md)
 
--   :lucide-network: **Architecture**
-
-    ---
-
-    How a request reaches a student site, and every AWS resource explained.
-
-    [:lucide-arrow-right: See the design](architecture.md)
-
--   :lucide-terminal: **Instructor guide**
+-   :lucide-terminal: **2 Instructor guide**
 
     ---
 
     Launch the server, fix its address, install WordPress and add students in about 30 minutes.
 
-    [:lucide-arrow-right: Set it up](instructor/index.md)
+    [:lucide-arrow-right: Start the four steps](instructor/index.md)
 
--   :lucide-graduation-cap: **Student guide**
+-   :lucide-graduation-cap: **3 Student guide**
 
     ---
 
@@ -54,13 +44,13 @@ Kim Appeltans
 
     [:lucide-arrow-right: Get started](students/getting-started.md)
 
--   :lucide-wallet: **Costs and operations**
+-   :lucide-wallet: **4 Run the class**
 
     ---
 
-    Monthly costs, resizing, troubleshooting and shutting down at the end of term.
+    Monthly costs, troubleshooting and shutting down at the end of term.
 
-    [:lucide-arrow-right: Run it](operations/costs.md)
+    [:lucide-arrow-right: Run it](operations/index.md)
 
 -   :lucide-book-open: **Reference**
 
@@ -89,7 +79,12 @@ Kim Appeltans
 
 ## Why one shared server
 
-A server per student costs about twenty times as much and asks every student to manage Linux. A single WordPress Multisite server gives each student an isolated website and dashboard, while the instructor keeps one machine, one set of updates and one bill. [Choosing a server](choosing/index.md) compares server types, EC2 instance types and cloud providers, and explains each choice.
+A server per student costs about twenty times as much and asks every student to manage Linux. A single WordPress Multisite server gives each student an isolated website and dashboard, while the instructor keeps one machine, one set of updates and one bill. The [Servers guide](choosing/index.md) compares WordPress platforms, cloud providers, server types and EC2 instance types, and explains each choice.
 
 !!! info "Reference deployment"
     Every screenshot in this documentation comes from a working reference server, instance `i-063d1012272d684cb` in `us-west-2`, with network address `https://100-23-240-250.sslip.io`. Your server will have a different IP address and therefore different site addresses.
+
+---
+
+*Last updated December 17, 2026*
+{: .updated }

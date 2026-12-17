@@ -7,32 +7,34 @@ use_directory_urls = false
 extra_css = ["stylesheets/house.css", "stylesheets/brand.css"]
 copyright = "Copyright &copy; 2026 Kim Appeltans"
 nav = [
-  { "Overview" = "index.md" },
-  { "Choosing a server" = [
-    "choosing/index.md",
-    "choosing/server-types.md",
-    "choosing/cloud-providers.md",
-    "choosing/ec2-instance-types.md",
+  { "Home" = "index.md" },
+  { "Servers guide" = [
+    { "Why this setup" = "choosing/index.md" },
+    { "How it works" = "architecture.md" },
+    { "WordPress platforms compared" = "choosing/wordpress-platforms.md" },
+    { "Types of servers" = "choosing/server-types.md" },
+    { "Cloud providers compared" = "choosing/cloud-providers.md" },
+    { "EC2 instance types" = "choosing/ec2-instance-types.md" },
   ] },
-  { "Architecture" = "architecture.md" },
   { "Instructor guide" = [
-    "instructor/index.md",
-    "instructor/launch-server.md",
-    "instructor/fixed-address.md",
-    "instructor/install-wordpress.md",
-    "instructor/manage-students.md",
+    { "Overview: four steps" = "instructor/index.md" },
+    { "1. Launch the server" = "instructor/launch-server.md" },
+    { "2. Give it a fixed address" = "instructor/fixed-address.md" },
+    { "3. Install WordPress" = "instructor/install-wordpress.md" },
+    { "4. Add and manage students" = "instructor/manage-students.md" },
   ] },
   { "Student guide" = [
-    "students/getting-started.md",
+    { "Getting started" = "students/getting-started.md" },
   ] },
-  { "Operations" = [
-    "operations/costs.md",
-    "operations/troubleshooting.md",
-    "operations/shutdown.md",
+  { "Run the class" = [
+    { "Overview" = "operations/index.md" },
+    { "Costs and budget" = "operations/costs.md" },
+    { "Troubleshooting" = "operations/troubleshooting.md" },
+    { "Stop and shut down" = "operations/shutdown.md" },
   ] },
   { "Reference" = [
-    "reference/install-script.md",
-    "reference/glossary.md",
+    { "Setup script" = "reference/install-script.md" },
+    { "Glossary" = "reference/glossary.md" },
   ] },
 ]
 

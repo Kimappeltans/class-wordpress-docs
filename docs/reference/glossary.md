@@ -131,3 +131,8 @@ WP-CLI
 
 !!! question "Missing a term?"
     If a word in this documentation is not explained here, open an issue in the [documentation repository](https://github.com/Kimappeltans/class-wordpress-docs/issues) and it will be added.
+
+---
+
+*Last updated December 17, 2026*
+{: .updated }

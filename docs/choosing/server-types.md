@@ -230,5 +230,11 @@ The trade-off: we are responsible for operating system and WordPress updates. [T
 ## Related pages
 
 - [EC2 instance types](ec2-instance-types.md): choosing the size and family of the virtual machine
+- [Comparing WordPress platforms](wordpress-platforms.md): Harvard's platform and education vendors compared
 - [Comparing cloud providers](cloud-providers.md): prices and trade-offs across AWS, Azure, Google Cloud and VPS providers
 - [Glossary](../reference/glossary.md): definitions of every term used here
+
+---
+
+*Last updated December 17, 2026*
+{: .updated }

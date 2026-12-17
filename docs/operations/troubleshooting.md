@@ -42,3 +42,8 @@ sudo tail -n 50 /var/log/apache2/error.log # web server errors
 | Apache errors | `/var/log/apache2/error.log` |
 | Apache access | `/var/log/apache2/access.log` |
 | Certificate renewals | `/var/log/letsencrypt/letsencrypt.log` |
+
+---
+
+*Last updated December 17, 2026*
+{: .updated }

@@ -83,3 +83,8 @@ Click **Instances** in the left menu and select the new instance. Within a minut
 The public IP shown here is temporary. The next step replaces it with a fixed one.
 
 [Next: give it a fixed address →](fixed-address.md){ .md-button .md-button--primary }
+
+---
+
+*Last updated December 17, 2026*
+{: .updated }

@@ -96,3 +96,8 @@ Wait until the A record has spread (usually minutes, at most a day) before step 
 | Choose and customize any theme the instructor enabled | Create, archive or delete sites |
 | Edit menus, site title, logo and colors | Map custom domains |
 | Add users to their own site | Change server or network settings |
+
+---
+
+*Last updated December 17, 2026*
+{: .updated }
