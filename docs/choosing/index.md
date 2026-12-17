@@ -15,7 +15,7 @@ This platform runs on **one shared Amazon EC2 `t3.micro` server** because it giv
 
 | Question | Our answer | Consequence |
 |---|---|---|
-| Use a university or vendor WordPress platform instead? | **No, for this course**: it teaches hosting, so students need to see the server | HarvardSites WordPress or Domain of One's Own fit courses that only publish. See [Comparing WordPress platforms](wordpress-platforms.md). |
+| Use a university or vendor WordPress platform instead? | **No, for this course**: it teaches hosting, so students need to see the server | The university's WordPress service or Domain of One's Own fit courses that only publish. See [Comparing WordPress platforms](wordpress-platforms.md). |
 | Hosting model? | A **cloud virtual machine** (IaaS) | We control the operating system and stack; we also patch it. See [Types of servers](server-types.md). |
 | One server or one per student? | **One shared server** | About a twentieth of the cost; students get a site, not a server. See [Comparing cloud providers](cloud-providers.md). |
 | Which AWS service? | **EC2**, not Lightsail | Same price at this size, but EC2 teaches the concepts industry uses: instance types, security groups, Elastic IPs. |

@@ -80,7 +80,7 @@ Our weighting for a course that teaches web deployment to 20 students. Scores ar
 
 ## Related pages
 
-- [Comparing WordPress platforms](wordpress-platforms.md): BU's own WordPress, education vendors and managed WordPress, scored on security, sign-in and support
+- [Comparing WordPress platforms](wordpress-platforms.md): a university's own WordPress service, education vendors and managed WordPress, scored on security, sign-in and support
 - [EC2 instance types](ec2-instance-types.md): choosing the server size
 
 ---
