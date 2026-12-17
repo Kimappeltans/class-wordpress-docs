@@ -4,7 +4,7 @@ title: 1. Launch the server
 
 # Launch the server
 
-Kim Appeltans · Last updated December 16, 2026
+Kim Appeltans
 {: .byline }
 
 Create one Ubuntu virtual machine on Amazon EC2 with a firewall that lets web visitors in. Everything happens on a single page, **Launch an instance**.

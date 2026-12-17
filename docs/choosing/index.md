@@ -4,7 +4,7 @@ title: Choosing a server
 
 # Choosing a server
 
-Kim Appeltans · Last updated December 16, 2026
+Kim Appeltans
 {: .byline }
 
 This platform runs on **one shared Amazon EC2 `t3.micro` server** because it gives every student a working website for about **$12 a month for the whole class**, while still teaching real cloud infrastructure. This section explains the alternatives and why they lost.

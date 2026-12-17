@@ -4,7 +4,7 @@ title: Instructor guide
 
 # Instructor guide
 
-Kim Appeltans · Last updated December 16, 2026
+Kim Appeltans
 {: .byline }
 
 Setting up the class platform takes about 30 minutes and four tasks, done once at the start of the term.

@@ -4,7 +4,7 @@ title: 3. Install WordPress
 
 # Install WordPress Multisite
 
-Kim Appeltans · Last updated December 16, 2026
+Kim Appeltans
 {: .byline }
 
 One script installs the web stack, WordPress Multisite, a site and login for each student, and the HTTPS certificate. It runs for about 5 to 8 minutes.

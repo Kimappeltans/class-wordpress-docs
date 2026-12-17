@@ -4,7 +4,7 @@ title: Types of servers
 
 # Types of servers
 
-Kim Appeltans · Last updated December 16, 2026
+Kim Appeltans
 {: .byline }
 
 A website always runs on a **server**: a computer that is always on, connected to the internet, and answers requests from browsers. What changes between hosting types is **who owns that computer, who manages each layer of software on it, and how you pay for it**. This page explains each type in turn, then compares them side by side.

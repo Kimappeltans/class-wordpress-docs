@@ -4,7 +4,7 @@ title: EC2 instance types
 
 # EC2 instance types
 
-Kim Appeltans · Last updated December 16, 2026
+Kim Appeltans
 {: .byline }
 
 An **instance type** sets how much CPU and memory an EC2 server gets, and therefore its price. AWS offers hundreds; for a web server you only need to understand four families and how to read the name.

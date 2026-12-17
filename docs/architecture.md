@@ -4,7 +4,7 @@ title: Architecture
 
 # Architecture
 
-Kim Appeltans · Last updated December 16, 2026
+Kim Appeltans
 {: .byline }
 
 Every student site runs on the same server, behind the same address, in the same database. WordPress Multisite reads the name in the browser's address bar and serves the matching student's site.

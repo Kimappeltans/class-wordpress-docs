@@ -4,7 +4,7 @@ title: Glossary
 
 # Glossary
 
-Kim Appeltans · Last updated December 16, 2026
+Kim Appeltans
 {: .byline }
 
 Cloud and web hosting are full of jargon, and people who use it daily forget that others don't. Every term used in this documentation is defined here in plain language, in alphabetical order.

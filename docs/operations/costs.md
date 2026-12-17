@@ -4,7 +4,7 @@ title: Costs
 
 # Costs
 
-Kim Appeltans · Last updated December 16, 2026
+Kim Appeltans
 {: .byline }
 
 The whole class runs on one server for about **$12 a month** when it is always on, or **under $5 a month** when it is stopped outside class hours.

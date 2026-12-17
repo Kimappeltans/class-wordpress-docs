@@ -4,7 +4,7 @@ title: Overview
 
 # Classroom Cloud Platform
 
-Kim Appeltans · Last updated December 16, 2026
+Kim Appeltans
 {: .byline }
 
 **Deploying and managing student websites on AWS.**

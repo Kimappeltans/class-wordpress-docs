@@ -4,7 +4,7 @@ title: Comparing cloud providers
 
 # Comparing cloud providers
 
-Kim Appeltans · Last updated December 16, 2026
+Kim Appeltans
 {: .byline }
 
 For a 2 GB server big enough for a class of 20, every major provider costs between about **$12 and $20 a month**, and Oracle offers one free. Price alone does not decide it: this platform uses **AWS EC2** because the course teaches the cloud skills employers ask for, and the extra few dollars a month buy that.

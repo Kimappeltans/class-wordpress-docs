@@ -4,7 +4,7 @@ title: Stop and shut down
 
 # Stop and shut down
 
-Kim Appeltans · Last updated December 16, 2026
+Kim Appeltans
 {: .byline }
 
 ## Between classes: stop the server

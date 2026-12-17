@@ -4,7 +4,7 @@ title: Troubleshooting
 
 # Troubleshooting
 
-Kim Appeltans · Last updated December 16, 2026
+Kim Appeltans
 {: .byline }
 
 | Symptom | Likely cause | Fix |
